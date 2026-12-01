@@ -1,0 +1,1 @@
+{"name":"halden-stories","version":"1.0.0","private":true,"type":"module","scripts":{"dev":"vite --host 127.0.0.1","generate:map":"node scripts/generate-map.mjs","build":"vite build","preview":"vite preview --host 127.0.0.1"},"devDependencies":{"vite":"^6.4.1","d3-geo":"^3.1.1","topojson-client":"^3.1.0"}}
