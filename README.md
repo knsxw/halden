@@ -21,4 +21,4 @@ Media under `public/assets/` is supplied by the design brief. Fonts are Source S
 
 Hover or focus a region to preview; click to open. Drag horizontally or use arrow buttons / arrow keys to change stories. Escape or Back returns to the map. Mobile uses bottom zone chips and vertically stacked story cards. Reduced-motion preferences use still images and immediate transitions.
 
-Animation uses `window.haldenClock`, a Web Animation time source. For frame capture, pause it and assign `currentTime`. `window.halden` exposes navigation and state for inspection. Video motion remains native, and may be manually sought alongside the scene clock for deterministic captures.
+Animation uses `window.haldenClock`, a Web Animation time source. For frame capture, pause it and assign `currentTime`. `window.halden` exposes navigation and state for inspection. When the clock is paused and sought, the video seeks to the same loop time; allow its seek to settle before capturing a frame.
